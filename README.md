@@ -24,6 +24,8 @@ Alongside this, I'm developing a rural healthcare funding intelligence project, 
 
 An interactive customer intelligence platform for a fictional B2B SaaS company, built on independently generated synthetic data. It combines recurring revenue analytics, calibrated churn prediction, survival forecasting and model evaluation across six workspaces.
 
+Inspired by my 2024 MSc Big Data dissertation at the University of Stirling, independently redeveloped for a synthetic B2B SaaS business.
+
 [![Forma executive dashboard — genuine application screenshot](https://raw.githubusercontent.com/JackOrmston/customer-retention-intelligence/main/docs/screenshots/executive.png)](https://forma-retention-intelligence.streamlit.app/)
 
 *Executive overview — screenshot from the public Forma application, using synthetic data.*
@@ -45,14 +47,6 @@ Building an evidence-led analytical foundation for understanding rural healthcar
 **In development · NLP & Graph Analytics**
 
 Exploring character identification, entity resolution and evidence-grounded interactions in literature, starting with Dostoevsky's *Crime and Punishment*.
-
-### Customer retention research — MSc dissertation
-
-![Customer retention research](assets/projects/academic-research.svg)
-
-**Academic research · University of Stirling**
-
-Investigated machine learning approaches to customer churn in the paint industry. This research inspired Forma's independent redevelopment using synthetic data.
 
 ## Technical toolkit
 
