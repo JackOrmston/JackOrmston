@@ -64,9 +64,9 @@ My public repositories reflect my independent research, technical interests and 
 
 ![Curated languages and technologies](assets/stats/technologies.svg?v=6)
 
-## Repository insights
+## Language insights
 
-![Public repository language distribution and recognised dependencies](assets/stats/languages.svg?v=4)
+![Public repository language distribution](assets/stats/languages.svg?v=5)
 
 Language shares use GitHub-reported source bytes, not proficiency or time spent. Statistics exclude private, forked, archived and profile repositories.
 
