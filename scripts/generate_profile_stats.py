@@ -112,20 +112,16 @@ def icon(name,x,y):
 
 def toolkit(detected):
     groups = {k:list(v) for k,v in CONFIG["groups"].items()}
-    curated = {n for v in groups.values() for n in v}
-    extra = sorted(detected-curated)
-    if extra:
-        groups["Additional detected technologies"] = extra
     body = text(30,35,"TECHNICAL TOOLKIT / 01",13)+text(30,72,"Languages & technologies",30,serif=True)+rect(30,88,740,1,RUST)
     y=120
     for label,names in groups.items():
         body += text(30,y,label,20,serif=True)
         for i,name in enumerate(names):
-            x=30+(i%4)*185
-            yy=y+18+(i//4)*65
+            x=30+(i%5)*148
+            yy=y+18+(i//5)*65
             body += rect(x,yy,38,38,GREEN,5)+icon(name,x+5,yy+5)+text(x+46,yy+24,name,14)
-        y += 30+((len(names)+3)//4)*65
-    body += text(30,y,"Curated experience and recognised public-project dependencies.",12)
+        y += 30+((len(names)+4)//5)*65
+    body += text(30,y,"Curated technologies used across my professional and personal projects.",12)
     return svg(body,y+25,PAPER,"Technical toolkit")
 
 def insights(count,langs,detected):
