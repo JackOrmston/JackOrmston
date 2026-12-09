@@ -10,7 +10,8 @@
       "scikit-learn",
       "TensorFlow",
       "spaCy",
-      "NetworkX"
+      "NetworkX",
+      "NumPy"
     ],
     "Analytics & visualisation": [
       "pandas",
@@ -39,7 +40,8 @@
     "Google Cloud": "googlecloud",
     "FastAPI": "fastapi",
     "Git": "git",
-    "pytest": "pytest"
+    "pytest": "pytest",
+    "NumPy": "numpy"
   },
   "dependencies": {
     "scikit-learn": "scikit-learn",
