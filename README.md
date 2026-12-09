@@ -50,7 +50,7 @@ Exploring character identification, entity resolution and evidence-grounded inte
 
 ## Technical toolkit
 
-![Curated languages and technologies](assets/stats/technologies.svg?v=4)
+![Curated languages and technologies](assets/stats/technologies.svg?v=5)
 
 ## Repository insights
 
