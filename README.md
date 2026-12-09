@@ -48,9 +48,21 @@ Building an evidence-led analytical foundation for understanding rural healthcar
 
 Exploring character identification, entity resolution and evidence-grounded interactions in literature, starting with Dostoevsky's *Crime and Punishment*.
 
+## Professional experience
+
+![Applied AI and Data Systems](assets/professional-experience.svg)
+
+Alongside my personal projects, I work as a Data Scientist, contributing to the development of commercial data-driven applications.
+
+My work brings together data science, analytics, applied AI and software development, with a focus on turning complex information into practical, accessible solutions.
+
+I'm particularly interested in the intersection of data, emerging technologies and real-world business challenges.
+
+My public repositories reflect my independent research, technical interests and ongoing professional development.
+
 ## Technical toolkit
 
-![Curated languages and technologies](assets/stats/technologies.svg?v=5)
+![Curated languages and technologies](assets/stats/technologies.svg?v=6)
 
 ## Repository insights
 
