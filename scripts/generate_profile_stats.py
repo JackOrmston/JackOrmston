@@ -138,26 +138,28 @@ def toolkit(detected):
     return svg(body,y+25,PAPER,"Technical toolkit")
 
 def insights(count,langs,detected):
-    body=text(30,35,"REPOSITORY INSIGHTS / 02",13,PAPER)+text(30,72,"Language distribution",30,PAPER,True)
-    total=sum(langs.values())
+    body=text(30,35,"LANGUAGE INSIGHTS / 02",13,PAPER)+text(30,72,"Language distribution",30,PAPER,True)
+    colors={"Python":PAPER,"SQL":RUST,"JavaScript":SLATE,"PHP":"#A9AD92","CSS":"#D4B8A0"}
+    fallback=[PAPER,RUST,SLATE,"#A9AD92","#D4B8A0"]
+    entries=sorted(((name,value) for name,value in langs.items() if value>0),key=lambda item:(-item[1],item[0]))
+    total=sum(value for _,value in entries)
+    y=108
     if total:
-        top=langs.most_common(5)
-        if len(langs)>5:
-            top.append(("Other",total-sum(v for _,v in top)))
-        colors=[PAPER,RUST,SLATE,"#A9AD92","#D4B8A0","#687D70"]
-        x=30
-        for i,(name,value) in enumerate(top):
-            w=740*value/total
-            body+=rect(x,92,w,20,colors[i])
-            x+=w
-            xx=30+(i%2)*370; yy=145+(i//2)*28
-            body+=rect(xx,yy-10,10,10,colors[i],2)+text(xx+18,yy,f"{name} — {value/total:.1%}",15,PAPER)
+        for name,value in entries:
+            share=value/total
+            color=colors.get(name,fallback[sum(ord(c) for c in name)%len(fallback)])
+            body+=text(30,y,name,16,PAPER)
+            body+=f'<text x="770" y="{y}" text-anchor="end" fill="{PAPER}" font-size="16" font-family="Arial,sans-serif">{share:.1%}</text>'
+            body+=rect(30,y+12,740,14,"#40564D",3)
+            body+=rect(30,y+12,740*share,14,color,3)
+            y+=60
     else:
-        body+=text(30,110,"No public project language data yet.",18,PAPER)
-        body+=text(30,138,"Statistics will appear as projects are published.",14,PAPER)
-    divider = 145 + ((len(top)-1)//2)*28 + 25 if total else 160
-    body+=rect(30,divider,740,1,SLATE)+text(30,divider+38,count,30,PAPER)+text(30,divider+60,"Public repositories",14,PAPER)+text(400,divider+38,len(detected),30,PAPER)+text(400,divider+60,"Recognised dependencies",14,PAPER)+text(30,divider+95,"Public personal repositories only · language share by GitHub-reported bytes",12,PAPER)
-    return svg(body,divider+115,GREEN,"Public repository insights")
+        body+=text(30,y,"No public project language data yet.",16,PAPER)
+        y+=38
+    divider=y-12
+    body+=rect(30,divider,740,1,SLATE)
+    body+=text(30,divider+26,"Automatically updated from public personal repositories.",12,PAPER)
+    return svg(body,divider+46,GREEN,"Public repository language distribution")
 
 def main():
     repos=list(repositories())
