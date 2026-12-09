@@ -18,7 +18,7 @@ Alongside this, I'm developing a rural healthcare funding intelligence project, 
 
 ### [Forma — Customer Retention Intelligence](https://github.com/JackOrmston/customer-retention-intelligence)
 
-[![Forma — Customer Retention Intelligence](https://raw.githubusercontent.com/JackOrmston/customer-retention-intelligence/main/assets/banner.svg)](https://github.com/JackOrmston/customer-retention-intelligence)
+[![Forma — Customer Retention Intelligence](assets/projects/forma.svg)](https://github.com/JackOrmston/customer-retention-intelligence)
 
 **Public release · Data Science & Analytics**
 
