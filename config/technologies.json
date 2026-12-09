@@ -1,26 +1,41 @@
 {
   "groups": {
-    "Languages & databases": [
+    "Programming languages": [
       "Python",
       "SQL",
-      "MySQL",
-      "MongoDB"
+      "PHP",
+      "JavaScript",
+      "CSS"
     ],
-    "Machine learning & applied AI": [
+    "Machine learning & data science": [
+      "NumPy",
+      "pandas",
       "scikit-learn",
       "TensorFlow",
       "spaCy",
-      "NetworkX",
-      "NumPy"
+      "NetworkX"
+    ],
+    "Generative AI & retrieval": [
+      "Vertex AI",
+      "Gemini",
+      "OpenAI",
+      "RAG",
+      "Vector search",
+      "Embeddings"
     ],
     "Analytics & visualisation": [
-      "pandas",
       "Power BI",
       "Plotly",
       "Streamlit"
     ],
-    "Engineering & infrastructure": [
+    "Databases & infrastructure": [
+      "MySQL",
+      "MongoDB",
       "Google Cloud",
+      "Cloud Run",
+      "Docker"
+    ],
+    "Software development": [
       "FastAPI",
       "Git",
       "pytest"
@@ -41,7 +56,14 @@
     "FastAPI": "fastapi",
     "Git": "git",
     "pytest": "pytest",
-    "NumPy": "numpy"
+    "NumPy": "numpy",
+    "PHP": "php",
+    "JavaScript": "javascript",
+    "CSS": "css3",
+    "Gemini": "googlegemini",
+    "OpenAI": "openai",
+    "Cloud Run": "googlecloud",
+    "Docker": "docker"
   },
   "dependencies": {
     "scikit-learn": "scikit-learn",
