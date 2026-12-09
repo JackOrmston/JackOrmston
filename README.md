@@ -10,18 +10,37 @@ This is a space for my personal projects, experiments and research — a chance 
 
 ## Currently exploring
 
-**Literary Character Network Intelligence**
+I'm currently exploring how predictive modelling and business intelligence can support better commercial decisions. My latest project, Forma, brings customer analytics, churn prediction and survival forecasting together in an interactive application. I'm now refining its usability, risk explanations and research presentation.
 
-I'm exploring how NLP and graph analytics can help us understand relationships between fictional characters, starting with Dostoevsky's *Crime and Punishment*.
-
-One of the more interesting challenges is resolving the different names, patronymics and nicknames used for the same character. I'm developing a reproducible approach to character identification, interaction extraction and network analysis.
+Alongside this, I'm developing a rural healthcare funding intelligence project, exploring how public funding data can be transformed into reliable, geographically focused analytics. My literary network research continues to explore character identity, interaction extraction and graph analysis.
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| Literary Character Network Intelligence (in development) | NLP, entity resolution and graph analytics |
-| Customer retention research (MSc dissertation) | Feature engineering, classification and model evaluation |
+### [Forma — Customer Retention Intelligence](https://github.com/JackOrmston/customer-retention-intelligence)
+
+**Public release · Data Science & Analytics**
+
+An interactive customer intelligence platform for a fictional B2B SaaS company, built on independently generated synthetic data. It combines recurring revenue analytics, calibrated churn prediction, survival forecasting and model evaluation across six workspaces.
+
+[Explore the live dashboard](https://forma-retention-intelligence.streamlit.app/) · [View the repository and research](https://github.com/JackOrmston/customer-retention-intelligence)
+
+### Rural Healthcare Funding Intelligence
+
+**In development · Analytics & Data Engineering**
+
+Building an evidence-led analytical foundation for understanding rural healthcare funding across US states, with an emphasis on source provenance, data modelling and reproducible analysis.
+
+### Literary Character Network Intelligence
+
+**In development · NLP & Graph Analytics**
+
+Exploring character identification, entity resolution and evidence-grounded interactions in literature, starting with Dostoevsky's *Crime and Punishment*.
+
+### Customer retention research — MSc dissertation
+
+**Academic research · University of Stirling**
+
+Investigated machine learning approaches to customer churn in the paint industry. This research inspired Forma's independent redevelopment using synthetic data.
 
 ## Technical toolkit
 
